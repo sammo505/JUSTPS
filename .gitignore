@@ -1,0 +1,25 @@
+# Dependencies
+/node_modules/
+/.venv/
+
+# Next.js build output
+/.next/
+/out/
+/build/
+
+# Environment variables
+.env*
+!.env.example
+
+# Vercel deployment configuration
+/.vercel/
+
+# Local editor settings
+/.vscode/
+
+# Generated and local files
+.DS_Store
+*.pem
+*.tsbuildinfo
+next-env.d.ts
+npm-debug.log*
